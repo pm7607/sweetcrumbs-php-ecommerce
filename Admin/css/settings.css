@@ -1,0 +1,36 @@
+/* Settings */
+
+.page-title{
+color:#9c4f19;
+font-weight:700;
+}
+
+.card{
+border:none;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+padding:30px;
+}
+
+.form-control,
+.form-select{
+border-radius:12px;
+}
+
+.form-control:focus,
+.form-select:focus{
+border-color:#ff5d8f;
+box-shadow:none;
+}
+
+.save-btn{
+background:#ff5d8f;
+color:#fff;
+padding:12px 30px;
+border-radius:30px;
+border:none;
+}
+
+.save-btn:hover{
+background:#ff3d79;
+}

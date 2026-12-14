@@ -1,0 +1,83 @@
+/* ===============================
+   About Us Page
+   Sweet Crumbs Admin Theme
+================================ */
+
+.page-title{
+    color:#9c4f19;
+    font-size:32px;
+    font-weight:700;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.form-label{
+    font-weight:600;
+    color:#9c4f19;
+}
+
+.form-control{
+    border-radius:15px;
+    padding:12px;
+}
+
+.form-control:focus{
+    border-color:#ff5d8f;
+    box-shadow:none;
+}
+
+textarea{
+    resize:none;
+}
+
+.btn-save{
+    background:#ff5d8f;
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    padding:10px 25px;
+    font-weight:600;
+}
+
+.btn-save:hover{
+    background:#ff3d79;
+    color:#fff;
+}
+
+.about-img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid #ffe5ef;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.card:hover{
+    
+    transition:.3s;
+}
+
+@media(max-width:768px){
+
+.page-title{
+    text-align:center;
+    font-size:28px;
+}
+
+.btn-save{
+    width:100%;
+    margin-top:15px;
+}
+
+.about-img{
+    width:170px;
+    height:170px;
+    margin-top:20px;
+}
+
+}

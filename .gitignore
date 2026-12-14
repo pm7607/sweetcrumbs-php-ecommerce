@@ -1,0 +1,16 @@
+# Backups / archives / database dumps other than the demo one
+*.zip
+*.rar
+*.bak
+*.crdownload
+
+# User-uploaded profile pictures (personal data)
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

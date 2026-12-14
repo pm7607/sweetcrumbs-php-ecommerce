@@ -1,0 +1,39 @@
+/* Logout */
+
+.logout-card{
+max-width:500px;
+margin:100px auto;
+background:#fff;
+border-radius:25px;
+padding:40px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.logout-card i{
+font-size:70px;
+color:#ff5d8f;
+margin-bottom:20px;
+}
+
+.logout-card h2{
+color:#9c4f19;
+margin-bottom:15px;
+}
+
+.btn-logout{
+background:#dc3545;
+color:#fff;
+padding:12px 30px;
+border-radius:30px;
+border:none;
+margin-right:10px;
+}
+
+.btn-cancel{
+background:#ff5d8f;
+color:#fff;
+padding:12px 30px;
+border-radius:30px;
+border:none;
+}

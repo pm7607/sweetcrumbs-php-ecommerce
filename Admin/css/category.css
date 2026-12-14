@@ -1,0 +1,142 @@
+/* ===============================
+   Category Page
+   Sweet Crumbs Admin Theme
+================================ */
+
+.page-title{
+    color:#9c4f19;
+    font-size:32px;
+    font-weight:700;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.search-box input{
+    border-radius:30px;
+    padding:12px 18px;
+    border:1px solid #ddd;
+}
+
+.search-box input:focus{
+    border-color:#ff5d8f;
+    box-shadow:none;
+}
+
+.form-select{
+    border-radius:30px;
+    padding:12px;
+}
+
+.btn-add{
+    background:#ff5d8f;
+    color:#fff;
+    border-radius:30px;
+    padding:10px 25px;
+    font-weight:600;
+    border:none;
+}
+
+.btn-add:hover{
+    background:#ff3d79;
+    color:#fff;
+}
+
+.table{
+    vertical-align:middle;
+}
+
+.table thead{
+    background:#fff1f5;
+}
+
+.table th{
+    color:#9c4f19;
+    font-weight:600;
+}
+
+.category-img{
+    width:70px;
+    height:70px;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.status{
+    padding:6px 15px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.active-status{
+    background:#d4edda;
+    color:#198754;
+}
+
+.inactive-status{
+    background:#f8d7da;
+    color:#dc3545;
+}
+
+.action-btn{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:50%;
+    margin-right:5px;
+}
+
+.edit-btn{
+    background:#ffc107;
+    color:#fff;
+}
+
+.delete-btn{
+    background:#dc3545;
+    color:#fff;
+}
+
+.edit-btn:hover{
+    background:#e0a800;
+}
+
+.delete-btn:hover{
+    background:#bb2d3b;
+}
+
+.table tbody tr:hover{
+    background:#fff8fb;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.page-title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.search-box{
+    margin-bottom:15px;
+}
+
+.btn-add{
+    width:100%;
+}
+
+.table{
+    min-width:900px;
+}
+
+.category-img{
+    width:55px;
+    height:55px;
+}
+
+}

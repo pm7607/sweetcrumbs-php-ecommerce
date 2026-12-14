@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0f5" />
+      <stop offset="100%" stop-color="#f8c8dc" />
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b95" />
+      <stop offset="100%" stop-color="#e91e63" />
+    </linearGradient>
+    <linearGradient id="brownGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a0522d" />
+      <stop offset="100%" stop-color="#6d3215" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bgGrad)" />
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#e91e63" stroke-width="3" stroke-dasharray="6 4" opacity="0.4" />
+  <g transform="translate(100, 96) scale(0.95)">
+    <rect x="-35" y="15" width="70" height="14" rx="7" fill="url(#brownGrad)" />
+    <path d="M-30,15 C-48,-5 -35,-35 -15,-30 C-10,-48 10,-48 15,-30 C35,-35 48,-5 30,15 Z" fill="url(#pinkGrad)" />
+    <circle cx="0" cy="-40" r="8" fill="#d32f2f" />
+    <path d="M0,-48 C5,-55 12,-55 15,-50" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" />
+    <circle cx="-42" cy="-10" r="3" fill="#ffb74d" opacity="0.8"/>
+    <circle cx="44" cy="5" r="3.5" fill="#ff7043" opacity="0.8"/>
+    <circle cx="38" cy="-25" r="2.5" fill="#e91e63" opacity="0.8"/>
+  </g>
+</svg>
